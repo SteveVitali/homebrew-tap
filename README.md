@@ -12,6 +12,16 @@ brew install SteveVitali/tap/claude-as
 
 Source: https://github.com/SteveVitali/claude-as
 
+## claude-beckon
+
+Native notifications and click-to-focus for every Claude Code session.
+
+```bash
+brew install SteveVitali/tap/claude-beckon
+```
+
+Source: https://github.com/SteveVitali/claude-beckon
+
 ## claude-hibernate
 
 Hibernate & wake Claude Code sessions across reboots.
