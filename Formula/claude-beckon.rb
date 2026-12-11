@@ -5,23 +5,23 @@
 class ClaudeBeckon < Formula
   desc "Native notifications and click-to-focus for every Claude Code session"
   homepage "https://github.com/SteveVitali/claude-beckon"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   depends_on "terminal-notifier" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.0/claude-beckon_1.0.0_darwin_amd64.tar.gz"
-      sha256 "5e6ceb05f20499b48a6f27edfc82751209d330bfe4d067ab0f19b272d1c4f1c1"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_darwin_amd64.tar.gz"
+      sha256 "53caa55dd1e471e05a7e46636fb842e8c5f781a961ab06da1ee1eb7d688e9a67"
 
       define_method(:install) do
         bin.install "claude-beckon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.0/claude-beckon_1.0.0_darwin_arm64.tar.gz"
-      sha256 "b6151a3bfa341dfe5429b52c72e864d4762385cabd007f5d405445f666b7ad7b"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_darwin_arm64.tar.gz"
+      sha256 "55f0b17de125a12d194119db410824daf97bee0a05f9a363a578c367b0ba804c"
 
       define_method(:install) do
         bin.install "claude-beckon"
@@ -31,15 +31,15 @@ class ClaudeBeckon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.0/claude-beckon_1.0.0_linux_amd64.tar.gz"
-      sha256 "975802d15846d2b68922893e18cca4321a0e9e5176e7762564eb2cc3dcce4ef8"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_linux_amd64.tar.gz"
+      sha256 "e54ee2a5a341af612eac13c05f5ba66f876163132eb0abab51e79dd9ee4cbef3"
       define_method(:install) do
         bin.install "claude-beckon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.0/claude-beckon_1.0.0_linux_arm64.tar.gz"
-      sha256 "1edabb2ffe9eef2399dd4833a162cdb07b3894d88841b28999263780bfb5284d"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_linux_arm64.tar.gz"
+      sha256 "9c217c61b74d2315a942764b9c57a7c727f8f4683de1d1317ff324ef28fb31e4"
       define_method(:install) do
         bin.install "claude-beckon"
       end
@@ -53,10 +53,10 @@ class ClaudeBeckon < Formula
         claude-beckon init
       Then check the install:
         claude-beckon doctor
-      Run the daemon one way only. With `brew services start claude-beckon`,
-      `init` sees Homebrew's service on macOS and installs no LaunchAgent of its own.
-      On Linux it cannot see it: use either `brew services` or `init`'s
-      claude-beckon.service, not both (see the README).
+      Run the daemon one way only. With `brew services start claude-beckon`
+      running, `init` sees Homebrew's service and installs no service of its own
+      (on Linux, only while its daemon runs): use either `brew services` or
+      `init`'s service, not both (see the README).
     EOS
   end
 
