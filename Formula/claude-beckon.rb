@@ -5,23 +5,23 @@
 class ClaudeBeckon < Formula
   desc "Native notifications and click-to-focus for every Claude Code session"
   homepage "https://github.com/SteveVitali/claude-beckon"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT"
 
   depends_on "terminal-notifier" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_darwin_amd64.tar.gz"
-      sha256 "53caa55dd1e471e05a7e46636fb842e8c5f781a961ab06da1ee1eb7d688e9a67"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.2/claude-beckon_1.0.2_darwin_amd64.tar.gz"
+      sha256 "9c3ef15e2ea9de0a1b0cde35ec0a6b5d977b0d10a0ae8f0c1b8634d431cbafe9"
 
       define_method(:install) do
         bin.install "claude-beckon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_darwin_arm64.tar.gz"
-      sha256 "55f0b17de125a12d194119db410824daf97bee0a05f9a363a578c367b0ba804c"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.2/claude-beckon_1.0.2_darwin_arm64.tar.gz"
+      sha256 "0fd3000761931d4e176451c8f7294e12d1e16fc9e187df0598907d2a3742f175"
 
       define_method(:install) do
         bin.install "claude-beckon"
@@ -31,15 +31,15 @@ class ClaudeBeckon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_linux_amd64.tar.gz"
-      sha256 "e54ee2a5a341af612eac13c05f5ba66f876163132eb0abab51e79dd9ee4cbef3"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.2/claude-beckon_1.0.2_linux_amd64.tar.gz"
+      sha256 "c422dea63d7ed32ad26f103c9658cdd0009fb727e0407e63b70b4ca253fb9212"
       define_method(:install) do
         bin.install "claude-beckon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.1/claude-beckon_1.0.1_linux_arm64.tar.gz"
-      sha256 "9c217c61b74d2315a942764b9c57a7c727f8f4683de1d1317ff324ef28fb31e4"
+      url "https://github.com/SteveVitali/claude-beckon/releases/download/v1.0.2/claude-beckon_1.0.2_linux_arm64.tar.gz"
+      sha256 "f88f3dd07417321a9fbbeda340561a5886c28127e32473d98b926f21a8a5c15b"
       define_method(:install) do
         bin.install "claude-beckon"
       end
