@@ -5,21 +5,21 @@
 class ClaudeReadout < Formula
   desc "Terminal-aware status line for Claude Code"
   homepage "https://github.com/SteveVitali/claude-readout"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.0/claude-readout_0.2.0_darwin_amd64.tar.gz"
-      sha256 "0ca2de203e06d5a31776837874b24ddd129b4f66ea21b31363e9a45668fcaed1"
+      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.1/claude-readout_0.2.1_darwin_amd64.tar.gz"
+      sha256 "643008bfad5821e1c6092f002f3bcad71898501e567b0f5c87cd65d18f609d96"
 
       define_method(:install) do
         bin.install "claude-readout"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.0/claude-readout_0.2.0_darwin_arm64.tar.gz"
-      sha256 "cfe0d9fa6f6e21373f82586eb7e1951e82a1df8dcde77ff95a64511ede8f43a0"
+      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.1/claude-readout_0.2.1_darwin_arm64.tar.gz"
+      sha256 "e98e0634a4fdab2f3393833f378ddf677c76340e60261540938ab8f27de920c9"
 
       define_method(:install) do
         bin.install "claude-readout"
@@ -29,15 +29,15 @@ class ClaudeReadout < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.0/claude-readout_0.2.0_linux_amd64.tar.gz"
-      sha256 "aa5a21be2c97f39a179c49bd6b4008861c31a2db64b6681f5ecad08aaf909916"
+      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.1/claude-readout_0.2.1_linux_amd64.tar.gz"
+      sha256 "60de719452b6922c442a7f1ebaafb995bc5a52af0a0b0cd035e326d080f0f937"
       define_method(:install) do
         bin.install "claude-readout"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.0/claude-readout_0.2.0_linux_arm64.tar.gz"
-      sha256 "c827b7d35e1e43871c3b887a4f0e5d696c91ed3054331b5aa4b98100e4247097"
+      url "https://github.com/SteveVitali/claude-readout/releases/download/v0.2.1/claude-readout_0.2.1_linux_arm64.tar.gz"
+      sha256 "d6a40704dd9cc935197ff51b9fef5d5affacce8d2ec1f20f2084b5ed4900fa36"
       define_method(:install) do
         bin.install "claude-readout"
       end
