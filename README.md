@@ -2,6 +2,16 @@
 
 Homebrew tap for [SteveVitali](https://github.com/SteveVitali)'s tools.
 
+## claude-artifact-sync
+
+Your Claude artifacts in each of your Claude accounts, with links that open in whichever one you are signed in to.
+
+```bash
+brew install SteveVitali/tap/claude-artifact-sync
+```
+
+Source: https://github.com/SteveVitali/claude-artifact-sync
+
 ## claude-as
 
 Multiple Claude Code accounts on one machine: separate logins, one shared setup.
