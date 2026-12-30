@@ -6,8 +6,8 @@ class ClaudeArtifactSync < Formula
 
   desc "Private copy of your Claude artifacts in each of your Claude accounts"
   homepage "https://github.com/SteveVitali/claude-artifact-sync"
-  url "https://github.com/SteveVitali/claude-artifact-sync/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "bca58869c911801b5cbd09db77d6ef8a0a82fdd924a2f221ad470e5d79092e72"
+  url "https://github.com/SteveVitali/claude-artifact-sync/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "cd2ff9eaf868f8624c1bea7f463342fc0336f9ac51a1be88726c6f8539471634"
   license "MIT"
   head "https://github.com/SteveVitali/claude-artifact-sync.git", branch: "main"
 
